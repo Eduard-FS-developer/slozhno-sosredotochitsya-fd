@@ -269,9 +269,6 @@
 
   .content-section__can-i-have-pictures {
     gap: 20px;
-  }
-
-  .content-section__can-i-have-pictures {
     grid-template-columns: 1fr 1fr 1fr;
   }
 
