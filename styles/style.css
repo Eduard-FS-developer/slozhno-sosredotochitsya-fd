@@ -77,7 +77,7 @@
 
 .header__theme-menu-button {
   color: var(--theme-menu-text-color, #ff0070);
-  font-family: "IBM Plex mono";
+  font-family: var(--font-family), monospace;
   font-weight: normal;
   text-transform: lowercase;
   background-color: transparent;
